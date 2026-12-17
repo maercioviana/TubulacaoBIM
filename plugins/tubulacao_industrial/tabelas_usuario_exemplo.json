@@ -1,0 +1,26 @@
+{
+  "_ajuda": "Copie para tabelas_usuario.json. 'especs' altera/acrescenta linhas de tabela; 'servicos' acrescenta classes de utilização. Cores em 0..1.",
+  "especs": {
+    "ACO_B3610": {
+      "rows": [
+        {"id": "4", "esp": {"40": 6.02, "80": 8.56}}
+      ]
+    },
+    "MEU_TUBO": {
+      "nome": "Meu tubo especial (fabricante X)",
+      "norma": "Catálogo fabricante X",
+      "material": "PRFV",
+      "familia": "pvc",
+      "dens": 1.8,
+      "series": ["PN 10", "PN 16"],
+      "pn": {"PN 10": 10, "PN 16": 16},
+      "rows": [
+        {"id": "DN100", "dn": 100, "de": 110.0, "nps": "", "esp": {"PN 10": 5.0, "PN 16": 7.0}},
+        {"id": "DN150", "dn": 150, "de": 160.0, "nps": "", "esp": {"PN 10": 6.5, "PN 16": 9.0}}
+      ]
+    }
+  },
+  "servicos": {
+    "MEU_SERVICO": {"nome": "Meu serviço", "cor": [0.2, 0.7, 0.9], "nbr": "Azul claro", "spec": "MEU_TUBO", "serie": "PN 10", "dn": "DN100"}
+  }
+}
